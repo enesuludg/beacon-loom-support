@@ -1,0 +1,32 @@
+name: Beacon Loom support · Oyuncu desteği
+description: Contact the game developer about gameplay, accessibility or a purchase issue.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This report and your GitHub username are public. Describe the issue without account details, emails, device identifiers, purchase receipts or playtest logs.
+        Bu talep ve GitHub kullanıcı adın herkese açıktır. Hesap bilgilerini, e-posta adresini, cihaz tanımlayıcılarını, makbuzlarını veya oyun testi günlüğünü gönderme.
+  - type: dropdown
+    id: category
+    attributes:
+      label: Topic · Konu
+      options:
+        - Gameplay · Oynanış
+        - Accessibility · Erişilebilirlik
+        - Chartroom purchase · Harita Odası satın alımı
+        - Privacy · Gizlilik
+        - Other feedback · Diğer geri bildirim
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened? · Ne oldu?
+      description: Include the chart, what you tapped and what you expected. Haritayı, son dokunuşunu ve beklediğin sonucu yaz.
+    validations:
+      required: true
+  - type: input
+    id: software
+    attributes:
+      label: Game version and iOS version · Oyun ve iOS sürümü
+      description: Optional · İsteğe bağlı
